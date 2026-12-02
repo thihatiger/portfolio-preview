@@ -1,4 +1,4 @@
-import {streamMarkup,setupWorkStream} from './work-stream.js?v=46129d3157ec';
+import {streamMarkup,setupWorkStream} from './work-stream.js?v=ac5d0cd0d5fb';
 const escapeHtml=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let cleanup=()=>{};
 let introShown=false;
@@ -22,7 +22,7 @@ export function renderHome(db){
  const streamCleanup=setupWorkStream(document.querySelector('.work-stream'));
  cleanup=()=>{streamCleanup();motionCleanup();window.removeEventListener('scroll',onScroll);window.removeEventListener('resize',onScroll);observer.disconnect()};
 }
-export function renderPending(page){disposeHome();document.body.classList.add('public-top');document.body.classList.toggle('blog-dark',page==='blog');const names={about:'ABOUT',works:'WORKS',contact:'CONTACT','coming-soon':'COMING SOON',blog:'BLOG'};document.querySelector('#app').innerHTML=`<div class="portfolio-home ${page==='blog'?'blog-page':''}">${header(true,page)}<main class="pending-page"><h1 lang="en">${names[page]||'PAGE NOT FOUND'}</h1><p>${page==='blog'?'私の思考や人となりを伝える読み物を、準備しています。':page==='coming-soon'?'この作品は準備中です。':names[page]?'このページは準備中です。':'ページが見つかりませんでした。'}</p><a href="#/home" data-route>トップへ戻る</a></main>${footer()}</div>`}
+export function renderPending(page){disposeHome();document.body.classList.add('public-top');document.body.classList.toggle('blog-dark',page==='blog');const names={about:'ABOUT',works:'WORKS',contact:'CONTACT','coming-soon':'COMING SOON',blog:'COMING SOON...'};document.querySelector('#app').innerHTML=`<div class="portfolio-home ${page==='blog'?'blog-page':''}">${header(true,page)}<main class="pending-page"><h1 lang="en">${names[page]||'PAGE NOT FOUND'}</h1><p>${page==='blog'?'私の思考や人となりを伝える読み物を、準備しています。':page==='coming-soon'?'この作品は準備中です。':names[page]?'このページは準備中です。':'ページが見つかりませんでした。'}</p><a href="#/home" data-route>トップへ戻る</a></main>${footer()}</div>`}
 
 document.fonts.load('400 20px PortfolioAvenir','ABOUT WORKS CONTACT').then(()=>{document.documentElement.dataset.englishFont=[...document.fonts].some(f=>f.family==='PortfolioAvenir'&&f.status==='loaded')?'avenir-next-regular':'fallback'}).catch(()=>{document.documentElement.dataset.englishFont='fallback'});
 

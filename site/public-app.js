@@ -1,7 +1,7 @@
-import {renderAbout} from './about-page.js?v=46129d3157ec';
-import {renderContact} from './contact.js?v=46129d3157ec';
-import {renderWorks} from './works.js?v=46129d3157ec';
-import {renderHome,renderPending,disposeHome} from './home.js?v=46129d3157ec';
+import {renderAbout} from './about-page.js?v=ac5d0cd0d5fb';
+import {renderContact} from './contact.js?v=ac5d0cd0d5fb';
+import {renderWorks} from './works.js?v=ac5d0cd0d5fb';
+import {renderHome,renderPending,disposeHome} from './home.js?v=ac5d0cd0d5fb';
 import {loadAdobeKit} from './adobe-kit.js';
 const $=s=>document.querySelector(s), badges=['企画・提案','ブランドづくり','体験設計','伝え方の設計','実現の推進'];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
