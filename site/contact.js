@@ -1,4 +1,4 @@
-import {renderPending} from './home.js?v=5f62e545f686';
+import {renderPending} from './home.js?v=629921cfe1c7';
 export function renderContact(){
  renderPending('contact');
  const main=document.querySelector('.pending-page');main.className='contact-page';
