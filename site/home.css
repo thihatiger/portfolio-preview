@@ -164,3 +164,8 @@ body.blog-dark{background:#000;color:#fff}
 .blog-entry:hover>img,.blog-entry:focus-visible>img{filter:brightness(0) invert(1)}
 .blog-entry .blog-disc:before,.blog-entry .blog-disc:after{content:none;animation:none}
 @media(max-width:680px){.blog-entry{top:calc(85vw - 32px)}}
+
+/* Match the Illustrator entrance arrow: about 2.4 times the door width. */
+.blog-entry .blog-label{display:block;width:72px;text-align:center}
+.blog-entry .blog-label .line-arrow:after{width:12px}
+@media(max-width:680px){.blog-entry>.blog-button{width:60px;min-width:60px}.blog-entry .blog-label{width:60px}.blog-entry .blog-label .line-arrow:after{width:10px}}

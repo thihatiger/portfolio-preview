@@ -1,4 +1,4 @@
-import {streamMarkup,setupWorkStream} from './work-stream.js?v=aaba64870e8c';
+import {streamMarkup,setupWorkStream} from './work-stream.js?v=5f62e545f686';
 const escapeHtml=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let cleanup=()=>{};
 let introShown=false;
