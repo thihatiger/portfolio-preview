@@ -1,0 +1,27 @@
+.home-works .work-stream{--stream-card-width:calc((100cqw - 76px)/3);--stream-gap:38px;container-type:inline-size;width:100%;max-width:100%;min-width:0}
+.work-stream-viewport{width:100%;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;padding:8px 0;overscroll-behavior-x:contain;scroll-behavior:auto}
+.work-stream-viewport::-webkit-scrollbar{display:none}
+.work-stream-track{display:flex;width:max-content}
+.work-stream-group{display:flex;flex:none;gap:var(--stream-gap);padding-right:var(--stream-gap)}
+.home-works .work-stream .showcase-card{width:var(--stream-card-width);flex:0 0 var(--stream-card-width);min-height:0;min-width:0;max-width:none;aspect-ratio:2723/1921}
+.home-works .work-stream .showcase-card:focus-visible{outline-offset:-4px}
+.work-stream[data-count="1"] .work-stream-track{width:100%}
+.work-stream[data-count="1"] .work-stream-group{width:100%;padding:0;justify-content:center}
+
+
+
+
+.stream-selected-row{display:flex;align-items:center;gap:16px;padding:15px 0}
+.stream-order{font-size:13px;color:#666;flex:0 0 24px}
+.stream-selected-title{flex:1;min-width:0;overflow-wrap:anywhere;font-family:PortfolioAvenir,'Avenir Next',Zen,sans-serif}
+.stream-order-actions{display:flex;gap:6px;flex-shrink:0}
+.stream-order-actions button{padding:7px 10px}
+.stream-add-row{display:flex;align-items:center;gap:12px}
+.stream-add-row select{flex:1;min-width:0}
+.stream-add-row button{flex-shrink:0}
+@media(min-width:681px) and (max-width:1100px){.home-works .work-stream{--stream-card-width:calc((100cqw - 48px)/3);--stream-gap:24px}}
+@media(max-width:680px){.home-works .work-stream{--stream-card-width:70vw;--stream-gap:20px}.stream-selected-row{gap:10px;flex-wrap:wrap}.stream-order-actions{margin-left:auto}.stream-order-actions button{min-height:44px}.stream-add-row{flex-wrap:wrap}.stream-add-row select{flex-basis:100%}}
+
+/* Restore the original right-aligned View More, without a playback-controls row. */
+.home-works>.works-more{margin:40px 9.4% 0 auto}
+@media(max-width:680px){.home-works>.works-more{margin:28px 20px 0 auto}}

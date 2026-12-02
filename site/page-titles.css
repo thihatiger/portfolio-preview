@@ -1,0 +1,18 @@
+/* Shared page titles reached from the main header: selected size C. */
+.portfolio-home{--page-title-size:48px}
+.portfolio-home.about-page .about-page-title,
+.portfolio-home .works-intro h1,
+.portfolio-home .contact-intro h1{font-size:var(--page-title-size)}
+@media(max-width:680px){.portfolio-home{--page-title-size:36px}}
+
+/* Shared title rhythm: same top edge, line box and gap to the next content. */
+.portfolio-home{--page-title-top:192px;--page-title-after:128px}
+.about-layout,.works-page,.contact-page{padding-top:var(--page-title-top)}
+.portfolio-home.about-page .about-page-title,
+.portfolio-home .works-intro h1,
+.portfolio-home .contact-intro h1{line-height:1.1;margin:0 0 var(--page-title-after)}
+.works-intro>p,.contact-intro>p{margin-top:0}
+@media(max-width:680px){.portfolio-home{--page-title-top:139px;--page-title-after:80px}}
+
+/* Prevent the old WORKS intro margin from replacing the shared h1 gap. */
+.works-intro{display:flow-root;margin-bottom:0}
