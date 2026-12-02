@@ -1,4 +1,4 @@
-import {renderPending,showcaseCard} from './home.js?v=629921cfe1c7';
+import {renderPending,showcaseCard} from './home.js?v=04e36e9abc56';
 const focus=[
  ['企画・提案','Planning','課題を捉え、新しい企画や解決策を構想・提案する。'],
  ['ブランドづくり','Branding','ビジョンやルールを定め、一貫した表現につなげる。'],

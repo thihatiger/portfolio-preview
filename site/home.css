@@ -175,3 +175,6 @@ body.blog-dark{background:#000;color:#fff}
 .blog-entry .blog-label{position:absolute;left:0;bottom:1.4px;padding:0 0 4px;font-size:10px;line-height:1.2;letter-spacing:0}
 .blog-entry .blog-question{display:block;transform:translateX(-6.5%)}
 @media(max-width:680px){.blog-entry>.blog-button{height:37.255px}.blog-entry .blog-label{bottom:1.2px;padding-bottom:3.4px;font-size:8.333px}}
+
+/* Extend the hover disc past the door, label and arrow tip. */
+.blog-entry>.blog-disc{inset:-16px}
